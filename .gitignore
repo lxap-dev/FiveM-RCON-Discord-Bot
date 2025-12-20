@@ -1,0 +1,36 @@
+# ═══════════════════════════════════════════════════════════════
+# FiveM RCON Discord Bot - Git Ignore
+# ═══════════════════════════════════════════════════════════════
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Build
+dist/
+build/
+
+# Misc
+*.bak
+*.tmp
+*.temp

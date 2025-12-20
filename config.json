@@ -1,0 +1,58 @@
+{
+  "discord": {
+    "commandChannelID": "1452030392264818903",
+    "logChannelID": "1452030370546454652",
+    "guildID": "1451969008185118731"
+  },
+  "bot": {
+    "name": "FiveM RCON Bot",
+    "version": "1.0.0"
+  },
+  "embed": {
+    "color": "#5865F2",
+    "successColor": "#57F287",
+    "errorColor": "#ED4245",
+    "warningColor": "#FEE75C"
+  },
+  "explanatoryEmbed": {
+    "title": "🎮 FiveM RCON Control Panel",
+    "description": "Willkommen beim **RCON Control Panel**!\n\nMit diesem Bot kannst du RCON-Befehle direkt über Discord an deinen FiveM-Server senden.",
+    "fields": [
+      {
+        "name": "📋 Verwendung",
+        "value": "```/rcon [befehl]```",
+        "inline": false
+      },
+      {
+        "name": "🔧 Beispiele",
+        "value": "• `/rcon status` - Serverstatus anzeigen\n• `/rcon players` - Spielerliste anzeigen\n• `/rcon restart [resource]` - Resource neustarten",
+        "inline": false
+      },
+      {
+        "name": "⚠️ Hinweis",
+        "value": "Alle ausgeführten Befehle werden protokolliert.",
+        "inline": false
+      }
+    ],
+    "footer": {
+      "text": "FiveM RCON Bot • Sicher & Zuverlässig"
+    }
+  },
+  "commands": {
+    "suggestions": [
+      { "name": "refresh", "description": "Resources aktualisieren", "icon": "🔄" },
+      { "name": "resources", "description": "Alle Resources anzeigen", "icon": "📦" },
+      { "name": "players", "description": "Online Spieler anzeigen", "icon": "👥" },
+      { "name": "restart", "description": "Resource neustarten", "icon": "🔁" },
+      { "name": "stop", "description": "Resource stoppen", "icon": "⏹️" },
+      { "name": "start", "description": "Resource starten", "icon": "▶️" },
+      { "name": "save", "description": "Server speichern", "icon": "💾" },
+      { "name": "quit", "description": "Server stoppen", "icon": "🔌" }
+    ]
+  },
+  "settings": {
+    "deleteCommandAfter": true,
+    "showResponseInChannel": true,
+    "maxResponseLength": 1900
+  }
+}

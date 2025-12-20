@@ -1,0 +1,37 @@
+{
+  "name": "fivem-rcon-discord-bot",
+  "version": "1.0.0",
+  "description": "Control your FiveM server via Discord using txAdmin RCON",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "keywords": [
+    "fivem",
+    "rcon",
+    "discord",
+    "bot",
+    "txadmin",
+    "gta",
+    "server-management"
+  ],
+  "author": "Synzx (https://github.com/dpx-synzx)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dpx-synzx/fivem-rcon-discord-bot"
+  },
+  "bugs": {
+    "url": "https://github.com/dpx-synzx/fivem-rcon-discord-bot/issues"
+  },
+  "homepage": "https://github.com/dpx-synzx/fivem-rcon-discord-bot#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "socket.io-client": "^4.7.2"
+  }
+}
