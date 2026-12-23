@@ -1,4 +1,3 @@
-:: filepath: c:\Users\Synzx\Downloads\rcon bot\fivem-discord-rcon\install.bat
 @echo off
 chcp 65001 >nul
 title FiveM RCON Bot - Installer
