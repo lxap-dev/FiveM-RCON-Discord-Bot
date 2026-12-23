@@ -16,16 +16,16 @@
     "gta",
     "server-management"
   ],
-  "author": "Synzx (https://github.com/dpx-synzx)",
+  "author": "Synzx (https://github.com/lxap-dev)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dpx-synzx/fivem-rcon-discord-bot"
+    "url": "https://github.com/lxap-dev/fivem-rcon-discord-bot"
   },
   "bugs": {
-    "url": "https://github.com/dpx-synzx/fivem-rcon-discord-bot/issues"
+    "url": "https://github.com/lxap-dev/fivem-rcon-discord-bot/issues"
   },
-  "homepage": "https://github.com/dpx-synzx/fivem-rcon-discord-bot#readme",
+  "homepage": "https://github.com/lxap-dev/fivem-rcon-discord-bot#readme",
   "engines": {
     "node": ">=18.0.0"
   },
