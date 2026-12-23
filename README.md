@@ -18,7 +18,6 @@ Ein Discord Bot zur Steuerung deines FiveM Servers über txAdmin. Sende RCON-Bef
 
 **Made with 💜 by Lxap**
 
-- Discord: `zollfahndungsdienst`
 - GitHub: [lxap-dev](https://github.com/lxap-dev)
 
 ---
@@ -331,7 +330,6 @@ Dieses Projekt steht unter der MIT Lizenz.
 
 Bei Fragen oder Problemen:
 - Erstelle ein [Issue auf GitHub](https://github.com/lxap-dev/fivem-rcon-discord-bot/issues)
-- Discord: `zollfahndungsdienst`
 
 ### Credits
 
